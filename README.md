@@ -19,7 +19,7 @@ After the configuration lands on `main`, open **Workers & Pages** in the [Cloudf
 
 | Setting | Value |
 | --- | --- |
-| Worker name | `noah-peters-portfolio` |
+| Worker name | `portfolio` |
 | Repository | `noahpeters/portfolio` |
 | Production branch | `main` |
 | Automatic production deployments | Enabled |
