@@ -148,6 +148,27 @@ article.card[hidden] {
 	font-size: .8rem;
 }
 
+.dashboard-example {
+	margin: 20px 0 8px;
+}
+
+.dashboard-example img {
+	display: block;
+	width: 100%;
+	height: auto;
+	border-radius: 6px;
+}
+
+.dashboard-example figcaption {
+	margin-top: 10px;
+	font-size: .94rem;
+}
+
+.dashboard-source {
+	font-size: .85rem;
+	color: var(--muted);
+}
+
 /* timeline */
 .tl {
 	border-top: 1px solid var(--line);
