@@ -4,6 +4,8 @@ Static portfolio website.
 
 ## Deployment
 
+The production URL is https://noah.peters.haus/. The custom domain in `wrangler.jsonc` serves the entire hostname, with `index.html` at `/`. Use the Cloudflare account that manages the `peters.haus` zone.
+
 Cloudflare Workers Builds connects directly to GitHub. Once connected, each push to `main`, including a merged pull request, deploys the static site. Cloudflare manages the deployment token. This workflow requires no GitHub Actions secrets.
 
 ### Repository settings
