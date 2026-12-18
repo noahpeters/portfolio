@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8"/>
+		<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+		<meta content="light dark" name="color-scheme"/>
+		<link href="data:," rel="icon"/>
+		<!-- Page metadata: replace the title and description for this page. -->
+		<title>Noah Peters — Front-End &amp; Design Engineering</title>
+		<meta content="Portfolio of Noah Peters: senior front-end engineer (Meta Bulletin, Comet, Reality Labs) and builder of Cabinitron, DesignersTalking, FTOPS, and From Trees." name="description"/>
+		<link href="styles.css" rel="stylesheet"/>
+	</head>
+	<body>
+		<div class="layout">
+			<!-- Shared sidebar: copy this block from _template.html when adding a page. -->
+			<header class="rail">
+				<h1 class="name">Noah Peters</h1>
+				<p class="role">Software Engineer / Design Engineering</p>
+				<p class="lede">I build software products across product design, user experience and engineering. My work spans consumer publishing, professional applications, commerce and developer tooling.</p>
+				<nav aria-label="Sections" class="toc">
+					<a href="#work">Selected work</a>
+					<a href="#owned">Other products</a>
+					<a href="#scale">Engineering at scale</a>
+					<a href="#earlier">Career history</a>
+					<a href="#toolkit">Toolkit</a>
+					<a href="#approach">Approach</a>
+				</nav>
+				<div class="contact">
+					<a class="btn primary" href="mailto:noah@peters.haus">Email me</a>
+					<div class="row">
+						<a class="btn" href="https://github.com/noahpeters" rel="noopener" target="_blank">GitHub</a>
+						<a class="btn" href="https://www.linkedin.com/in/noahpeters/" rel="noopener" target="_blank">LinkedIn</a>
+					</div>
+				</div>
+			</header>
+			<main>
+				<!-- Page content starts here. -->
+				<section id="work">
+					<div class="sec-head">
+						<h2>Selected work</h2>
+					</div>
+					<p class="sec-sub">Product interfaces, design systems and the engineering behind them.</p>
+
+					<article class="project" id="cabinitron">
+						<div class="eyebrow">01 / Independent product</div>
+						<div class="intro">
+							<h2>Cabinitron</h2>
+							<p>A design and manufacturing platform for custom cabinetry and furniture. A living design system brings consistency to a complex application spanning design, fabrication and business operations.</p>
+						</div>
+						<div class="visual awaiting">
+							<div><strong>Room design &amp; 3D workspace</strong><span>Original application screenshot to be added</span></div>
+						</div>
+						<div class="tiles">
+							<div class="visual awaiting">
+								<div><strong>Living design system</strong><span>Component library screenshot pending</span></div>
+							</div>
+							<div class="visual awaiting">
+								<div><strong>Advanced cabinet editor</strong><span>Application screenshot pending</span></div>
+							</div>
+						</div>
+						<div class="meta">
+							<span>Product design</span>
+							<span>Design systems</span>
+							<span>3D interfaces</span>
+							<span>Full-stack engineering</span>
+						</div>
+						<div class="case-notes">
+							<h3>A living design system</h3>
+							<p>I maintain a shared component library alongside the application. Common controls, dialogs, selection patterns and layout conventions give new workflows an established starting point. Changes to shared components can improve existing screens without redesigning each one independently.</p>
+							<h3>Designing for a manufacturing workflow</h3>
+							<p>The interface connects room layouts, cabinet construction, material selection and fabrication documentation. The challenge is making detailed manufacturing decisions accessible while preserving the precision needed to build the result.</p>
+							<h3>Engineering the product end to end</h3>
+							<p>The same product connects design to estimating, approvals and production. Its underlying architecture supports parametric objects, material and hardware catalogs, and manufacturing geometry.</p>
+						</div>
+						<details>
+							<summary>Engineering behind the interface</summary>
+							<p>Parametric design, material and hardware catalogs, manufacturing documentation, geometry and rendering, estimating and customer workflows. Shared UI components support consistent interaction patterns across the application.</p>
+						</details>
+						<a class="case-link" href="cabinitron.html">Read case study</a>
+						<a class="case-link" href="design-system.html" style="margin-left:18px">Explore the design system</a>
+					</article>
+
+					<article class="project" id="bulletin">
+						<div class="eyebrow">02 / Meta / 2021 launch</div>
+						<div class="intro">
+							<h2>Bulletin</h2>
+							<p>Meta’s publishing platform for independent writers. I built the entire initial consumer front end, led publisher-facing UI engineering, and collaborated on product design and user experience.</p>
+						</div>
+						<div class="archive">
+							<figure>
+								<a href="https://cdn.searchenginejournal.com/wp-content/uploads/2021/06/screenshot-bulletin-website-60dc1e481e4ef.jpg"><img alt="Consumer homepage at launch" loading="lazy" onerror="this.hidden=true;this.parentElement.classList.add('image-unavailable');this.parentElement.textContent='Open original archival image';" src="https://cdn.searchenginejournal.com/wp-content/uploads/2021/06/screenshot-bulletin-website-60dc1e481e4ef.jpg"/></a>
+								<figcaption>Consumer homepage at launch</figcaption>
+							</figure>
+							<figure>
+								<a href="https://cdn.searchenginejournal.com/wp-content/uploads/2021/06/facebook-bulletin-screensho-60dc1c36a167c.png"><img alt="Mobile publication and subscription experience" loading="lazy" onerror="this.hidden=true;this.parentElement.classList.add('image-unavailable');this.parentElement.textContent='Open original archival image';" src="https://cdn.searchenginejournal.com/wp-content/uploads/2021/06/facebook-bulletin-screensho-60dc1c36a167c.png"/></a>
+								<figcaption>Mobile publication and subscription experience</figcaption>
+							</figure>
+							<figure>
+								<a href="https://cdn.searchenginejournal.com/wp-content/uploads/2021/06/screenshot-subscription-popup-60dc1c8d08399.png"><img alt="Reader subscription dialog" loading="lazy" onerror="this.hidden=true;this.parentElement.classList.add('image-unavailable');this.parentElement.textContent='Open original archival image';" src="https://cdn.searchenginejournal.com/wp-content/uploads/2021/06/screenshot-subscription-popup-60dc1c8d08399.png"/></a>
+								<figcaption>Reader subscription dialog</figcaption>
+							</figure>
+						</div>
+						<p class="note">Archival imagery: <a href="https://www.searchenginejournal.com/facebook-bulletin-for-writers/412036/">Search Engine Journal, June 30, 2021</a>. Publisher administration screenshots have not been recovered.</p>
+						<div class="meta">
+							<span>Consumer front end</span>
+							<span>Collaborative UX</span>
+							<span>Technical leadership</span>
+						</div>
+						<div class="case-notes">
+							<h3>Two audiences, two interfaces</h3>
+							<p>I owned the initial consumer front-end implementation, including the public experience for discovering and reading publications. I also led the publisher-facing UI engineering effort, working with product, design and research collaborators to shape the experience.</p>
+							<p>The public screenshots document the reader experience at launch. Publisher tooling is described separately because archival images of that authenticated interface have not been recovered.</p>
+						</div>
+						<details>
+							<summary>Role &amp; contribution</summary>
+							<p>Initial consumer-facing front-end implementation and leadership of the publisher-facing UI engineering effort. Product design and UX were collaborative. The original platform has since been discontinued.</p>
+							<p><a href="https://about.fb.com/news/2021/06/introducing-bulletin-a-platform-for-independent-writers/">Meta’s launch announcement</a> · <a href="https://web.archive.org/web/2021*/https://www.bulletin.com/">Archived website</a></p>
+						</details>
+						<a class="case-link" href="bulletin.html">Read case study</a>
+					</article>
+					<div class="pair">
+						<article class="project" id="from-trees">
+							<div class="eyebrow">03 / Commerce</div>
+							<div class="intro">
+								<h2>From Trees</h2>
+								<p>A brand and commerce experience for custom furniture and cabinetry, combining editorial presentation with a headless storefront.</p>
+							</div>
+							<div class="visual awaiting">
+								<div><strong>Website &amp; commerce</strong><span>Desktop and mobile screenshots pending</span></div>
+							</div>
+							<div class="meta">
+								<span>Responsive UI</span>
+								<span>Shopify Hydrogen</span>
+							</div>
+							<div class="case-notes">
+								<h3>Commerce for custom work</h3>
+								<p>The storefront combines project photography and product information with a shopping experience suited to furniture and cabinetry that can be customized.</p>
+							</div>
+							<details>
+								<summary>Engineering behind the interface</summary>
+								<p>Headless commerce implementation using Shopify Hydrogen and the Storefront API.</p>
+							</details>
+							<a href="https://from-trees.com/">Visit website</a>
+							<a class="case-link" href="from-trees.html">Read case study</a>
+						</article>
+
+						<article class="project" id="configurator">
+							<div class="eyebrow">04 / Interactive commerce</div>
+							<div class="intro">
+								<h2>Table configurator</h2>
+								<p>An interactive product experience that translates furniture customization choices into product specifications.</p>
+							</div>
+							<div class="visual awaiting">
+								<div><strong>Interactive furniture configuration</strong><span>Original screenshot or demonstration pending</span></div>
+							</div>
+							<div class="meta">
+								<span>Interactive UI</span>
+								<span>Product configuration</span>
+							</div>
+							<div class="case-notes">
+								<h3>Making configuration approachable</h3>
+								<p>The interface makes furniture options understandable to customers and connects their selections to the specifications needed for a custom product.</p>
+							</div>
+							<details>
+								<summary>Engineering behind the interface</summary>
+								<p>Configuration logic connects the customer-facing experience with product specifications and commerce.</p>
+							</details>
+							<a class="case-link" href="configurator.html">Read case study</a>
+						</article>
+					</div>
+				</section>
+
+				<section id="owned">
+					<div class="sec-head">
+						<span class="no">01</span>
+						<h2>Other products</h2>
+					</div>
+					<p class="sec-sub">Additional software products and internal tools I have built.</p>
+					<div class="work" id="workList">
+						<article class="card" data-kind="owned" style="display:block">
+							<div>
+								<p class="tag">Marketplace · community platform</p>
+								<h3><a href="https://designerstalking.com" rel="noopener" target="_blank">DesignersTalking</a></h3>
+								<p class="where">Co-founded with my wife · designerstalking.com</p>
+								<p class="body">A vendor discovery and community platform for interior designers — a searchable directory where trade vendors publish their profiles and discount terms, and designers find suppliers by what actually matters to them.</p>
+								<ul>
+									<li>Searchable vendor characteristics: woman-owned, minority-owned, veteran-owned, small/local business, custom work</li>
+									<li>Vendor-published trade program terms, so designers see real discount conditions up front</li>
+									<li>Directory, profiles, and admin tooling designed and built end to end</li>
+								</ul>
+								<div class="chips">
+									<span>React</span>
+									<span>Directory UX</span>
+									<span>Search &amp; filtering</span>
+									<span>Admin tooling</span>
+								</div>
+							</div>
+						</article>
+
+						<article class="card" data-kind="owned" style="display:block">
+							<div>
+								<p class="tag">Operations platform · internal tooling</p>
+								<h3>FTOPS</h3>
+								<p class="where">Built for From Trees · runs the shop daily</p>
+								<p class="body">The operations system behind my cabinetry business: customer records, tasks, communications, and job workflows in one place, integrated with the tools the business already uses.</p>
+								<ul>
+									<li>Integrates Shopify, QuickBooks, and Quo so orders, books, and messages stay in sync</li>
+									<li>Designed around the real workflow of a two-person shop — deposits, installs, follow-ups</li>
+									<li>Built after finding off-the-shelf small-business tooling ate the margin it promised to save</li>
+								</ul>
+								<div class="chips">
+									<span>React</span>
+									<span>Cloudflare Workers</span>
+									<span>D1</span>
+									<span>Queues</span>
+									<span>Durable Objects</span>
+									<span>API integrations</span>
+								</div>
+							</div>
+						</article>
+
+						<article class="card" data-kind="owned" style="display:block">
+							<div>
+								<p class="tag">Analytics · used by other shops</p>
+								<h3>Msgstats &amp; Métis</h3>
+								<p class="where">Founder-built tools</p>
+								<p class="body">Two more systems from the shop floor. <strong>Msgstats</strong> helps woodworking businesses understand which marketing actually produces messaging leads, and manage the inquiries that follow. <strong>Métis</strong> is an AI-assisted development orchestration platform connecting GitHub issues, coding agents, and pull requests.</p>
+								<ul>
+									<li>Msgstats: lead attribution and inquiry management for 20+ woodworking businesses</li>
+									<li>Métis: Cloudflare control plane for scheduling, dependencies, concurrency limits, and failure recovery across coding agents</li>
+								</ul>
+								<div class="chips">
+									<span>Data visualization</span>
+									<span>Lead analytics</span>
+									<span>GitHub integration</span>
+									<span>Agent orchestration</span>
+								</div>
+							</div>
+						</article>
+					</div>
+				</section>
+
+				<section id="scale">
+					<div class="sec-head">
+						<span class="no">02</span>
+						<h2>At scale</h2>
+					</div>
+					<p class="sec-sub">Selected architecture and engineering leadership work from Meta and ScienceLogic.</p>
+					<div class="work">
+						<article class="card" data-kind="scale" style="display:block">
+							<div>
+								<p class="tag">Meta · framework</p>
+								<h3>Comet</h3>
+								<p class="where">Senior Front-End Engineer · framework adoption &amp; generalization</p>
+								<p class="body">Led front-end architecture for Facebook's second product to adopt the then-new Comet framework, then partnered with Comet engineers to generalize the implementation for other Meta products.</p>
+								<ul>
+									<li>Server-side rendering, custom routing, and custom hot reloading</li>
+									<li>Deep Flowtype throughout; the patterns fed back into the framework itself</li>
+								</ul>
+								<div class="chips">
+									<span>React</span>
+									<span>Flow</span>
+									<span>SSR</span>
+									<span>Routing</span>
+									<span>Framework design</span>
+								</div>
+							</div>
+						</article>
+
+						<article class="card" data-kind="scale" style="display:block">
+							<div>
+								<p class="tag">Meta · Reality Labs</p>
+								<h3>Lab infrastructure</h3>
+								<p class="where">Senior Front-End Engineer · developer tooling &amp; hardware labs</p>
+								<p class="body">Led the Labman3 control-plane workstream for Reality Labs' hardware labs — replacing 10–15-minute polling with direct hardware integration for real-time reporting and automation.</p>
+								<ul>
+									<li>Full-stack lab management in PHP, JavaScript, React, and Python; resident expert for data storage and pipelines</li>
+									<li>Log ingestion pipelines, historical utilization analysis in Python and SQL, Ent/MySQL integration via message queues and Redis</li>
+									<li>Designed developer tools in Figma; UI specialist for Safe To Use (STU) build safety</li>
+								</ul>
+								<div class="chips">
+									<span>React</span>
+									<span>Python</span>
+									<span>PHP</span>
+									<span>Redis</span>
+									<span>Message queues</span>
+									<span>Figma</span>
+								</div>
+							</div>
+						</article>
+
+						<article class="card" data-kind="scale" style="display:block">
+							<div>
+								<p class="tag">Architecture · data visualization</p>
+								<h3>ScienceLogic</h3>
+								<p class="where">Senior Software Architect, UI · 2012–2018</p>
+								<p class="body">Principal architect for the UI and API layers of a network-monitoring platform, guiding an engineering organization of more than 60 people. Led two scrum teams through a ground-up front-end rewrite for monitoring and data visualization.</p>
+								<ul>
+									<li>Replacement app in Node.js, React, Redux, and GraphQL for cloud and on-prem, research through production</li>
+									<li>Designed a search language and its parser (PEG → AST); modular architecture for visualization and extensibility</li>
+									<li>Presented technical direction to customers; supported escalations</li>
+								</ul>
+								<div class="chips">
+									<span>Node.js</span>
+									<span>React</span>
+									<span>Redux</span>
+									<span>GraphQL</span>
+									<span>Data viz</span>
+									<span>Architecture</span>
+								</div>
+							</div>
+						</article>
+					</div>
+				</section>
+
+				<section id="earlier">
+					<div class="sec-head">
+						<span class="no">03</span>
+						<h2>Earlier work</h2>
+					</div>
+					<p class="sec-sub">The long arc: polling data, medical records, newsrooms, and a nuclear reactor. Every stop left a tool I still use.</p>
+					<div class="tl">
+						<div class="row" data-kind="earlier">
+							<div class="when">2018–2019</div>
+							<div>
+								<h3>Morning Consult</h3>
+								<p class="org">Senior Software Engineer · Washington, DC</p>
+								<p>Full-stack JavaScript apps and microservices to visualize, process, and manage opinion-polling data; set engineering standards and mentored junior developers. React, GraphQL, Go, AWS, PostgreSQL, Docker.</p>
+							</div>
+						</div>
+						<div class="row" data-kind="earlier">
+							<div class="when">2019–2025</div>
+							<div>
+								<h3>Meta — Business Extensions &amp; DataLab</h3>
+								<p class="org">Senior Front-End Engineer</p>
+								<p>Owned the initial end-to-end implementation of custom action buttons on Instagram and Facebook (booking and third-party integrations); built targeted calls to action in DataLab advertising analytics.</p>
+							</div>
+						</div>
+						<div class="row" data-kind="earlier">
+							<div class="when">2008–2012</div>
+							<div>
+								<h3>CGI</h3>
+								<p class="org">Lead Developer / Technical Lead · Fairfax, VA &amp; Albany, NY</p>
+								<p>Complete rewrite of an enterprise document workflow system for the medical industry; architecture for a clinical record system serving New York State psychiatric programs, leading a six-developer team.</p>
+							</div>
+						</div>
+						<div class="row" data-kind="earlier">
+							<div class="when">2003–2008</div>
+							<div>
+								<h3>Albany Times Union · WLS</h3>
+								<p class="org">Application Developer / DBA · VP of Technical Services</p>
+								<p>Editorial and distribution applications, database administration and query tuning; education and mental-health applications with local and overseas teams.</p>
+							</div>
+						</div>
+						<div class="row" data-kind="earlier">
+							<div class="when">1996–2002</div>
+							<div>
+								<h3>United States Navy</h3>
+								<p class="org">Nuclear Reactor Operator / Electronics Technician</p>
+								<p>Coordinated maintenance for 20 technicians on electronic reactor safety systems; Reactor Operator on an examination team earning an “Excellent” rating. Where the systems thinking started.</p>
+							</div>
+						</div>
+						<div class="row" data-kind="earlier">
+							<div class="when">Ongoing</div>
+							<div>
+								<h3>jsmeter &amp; the web platform</h3>
+								<p class="org">Open source · standards</p>
+								<p>Author of jsmeter, a JavaScript static-analysis and code-metrics tool. Invited Expert, W3C HTML Working Group. Associate of Science in Mathematics and Computer Science, Schenectady County Community College.</p>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section id="toolkit">
+					<div class="sec-head">
+						<span class="no">04</span>
+						<h2>Toolkit</h2>
+					</div>
+					<p class="sec-sub">What I reach for, honestly scoped — everything here is in production somewhere above.</p>
+					<div class="skills">
+						<div class="skillbox">
+							<h3>Front end &amp; design engineering</h3>
+							<div class="chips">
+								<span>React</span>
+								<span>TypeScript</span>
+								<span>JavaScript</span>
+								<span>Flow</span>
+								<span>React Native</span>
+								<span>Design systems</span>
+								<span>Data visualization</span>
+								<span>SSR</span>
+								<span>Figma</span>
+								<span>Redux</span>
+								<span>Apollo</span>
+								<span>Jest</span>
+							</div>
+						</div>
+						<div class="skillbox">
+							<h3>Back end &amp; data</h3>
+							<div class="chips">
+								<span>Node.js</span>
+								<span>Python</span>
+								<span>PHP</span>
+								<span>Go</span>
+								<span>GraphQL</span>
+								<span>SQL / MySQL</span>
+								<span>PostgreSQL</span>
+								<span>Redis</span>
+								<span>Message queues</span>
+								<span>Express</span>
+							</div>
+						</div>
+						<div class="skillbox">
+							<h3>Platforms I operate</h3>
+							<div class="chips">
+								<span>Cloudflare Workers</span>
+								<span>D1</span>
+								<span>Queues</span>
+								<span>Durable Objects</span>
+								<span>AWS</span>
+								<span>Docker</span>
+								<span>Linux</span>
+								<span>Shopify</span>
+							</div>
+						</div>
+						<div class="skillbox">
+							<h3>How I work</h3>
+							<div class="chips">
+								<span>Architecture</span>
+								<span>Tech lead</span>
+								<span>Mentorship</span>
+								<span>Customer collaboration</span>
+								<span>Conception → production</span>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section id="approach">
+					<div class="sec-head">
+						<span class="no">05</span>
+						<h2>Approach</h2>
+					</div>
+					<div class="note">
+						<p class="big">I build the interface and the system behind it — and lately, the business around both.</p>
+						<p>Running a cabinetry shop changed how I judge software: if it doesn't save time or make money for the person using it, it's decoration. That's the standard I brought to Bulletin's launch, to Labman3's real-time labs, and to every tool above that I still operate myself. Design and engineering aren't a handoff in my work; they're the same decision, made once, well.</p>
+						<p>Open to senior front-end and design-engineering roles, remote in the US. The fastest way to reach me is <a href="mailto:noah@peters.haus">noah@peters.haus</a>.</p>
+					</div>
+				</section>
+
+				<footer>
+					<span>Noah Peters · Riverside, California</span>
+					<span><a href="https://github.com/noahpeters" rel="noopener" target="_blank">GitHub</a> · <a href="https://www.linkedin.com/in/noahpeters/" rel="noopener" target="_blank">LinkedIn</a> · <a href="https://from-trees.com" rel="noopener" target="_blank">From Trees</a></span>
+				</footer>
+				<!-- Page content ends here. -->
+			</main>
+		</div>
+	</body>
+</html>

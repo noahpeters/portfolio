@@ -1,0 +1,36 @@
+.note {
+	background: var(--accent-soft);
+	border-radius: 16px;
+	padding: 26px 28px;
+}
+
+.note p {
+	margin: 0;
+	max-width: 66ch;
+}
+
+.note p + p {
+	margin-top: 12px;
+}
+
+.note .big {
+	font-family: var(--serif);
+	font-size: 1.35rem;
+	line-height: 1.35;
+}
+
+footer {
+	border-top: 1px solid var(--line);
+	padding-top: 22px;
+	color: var(--muted);
+	font-size: .88rem;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 24px;
+	justify-content: space-between;
+}
+
+footer a {
+	padding: 6px 0;
+}
+

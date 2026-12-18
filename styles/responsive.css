@@ -1,0 +1,49 @@
+@media (max-width:900px) {
+	.layout {
+		grid-template-columns: 1fr;
+	}
+
+	.rail {
+		position: static;
+		height: auto;
+		border-right: 0;
+		border-bottom: 1px solid var(--line);
+		padding: 32px 22px 28px;
+	}
+
+	.rail .name {
+		font-size: 2.2rem;
+	}
+
+	nav.toc {
+		flex-direction: row;
+		flex-wrap: wrap;
+	}
+
+	nav.toc a em {
+		display: none;
+	}
+
+	main {
+		padding: 32px 22px 56px;
+	}
+
+	article.card {
+		grid-template-columns: 1fr;
+		padding: 22px;
+	}
+
+	.viz {
+		order: -1;
+	}
+
+	.skills {
+		grid-template-columns: 1fr;
+	}
+
+	.tl .row {
+		grid-template-columns: 1fr;
+		gap: 4px;
+	}
+}
+

@@ -1,0 +1,25 @@
+/* skills */
+.skills {
+	display: grid;
+	grid-template-columns: repeat(2,1fr);
+	gap: 18px;
+}
+
+.skillbox {
+	background: var(--panel);
+	border: 1px solid var(--line);
+	border-radius: 16px;
+	padding: 22px 24px;
+}
+
+.skillbox h3 {
+	margin: 0 0 12px;
+	font-size: .95rem;
+}
+
+.skillbox .chips span {
+	font-size: .84rem;
+	padding: 5px 13px;
+	color: var(--ink);
+}
+

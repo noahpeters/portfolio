@@ -1,0 +1,221 @@
+#work .project {
+	border-top: 1px solid var(--line);
+	padding: 26px 0 34px;
+	scroll-margin-top: 24px;
+}
+
+#work .eyebrow {
+	font: 500 12px var(--mono);
+	color: var(--muted);
+	margin-bottom: 8px;
+	text-transform: uppercase;
+}
+
+#work .intro h2 {
+	font-size: 26px;
+	font-weight: 600;
+	margin: 0 0 8px;
+}
+
+#work .intro p {
+	margin: 0 0 18px;
+	max-width: 70ch;
+}
+
+#work .visual {
+	background: var(--accent-soft);
+	border: 1px dashed var(--line);
+	min-height: 240px;
+	display: grid;
+	place-items: center;
+	text-align: center;
+	padding: 18px;
+	border-radius: 8px;
+}
+
+#work .visual strong,#work .visual span {
+	display: block;
+}
+
+#work .visual span,#work .note {
+	font-size: 13px;
+	color: var(--muted);
+}
+
+#work .tiles,#work .archive {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 12px;
+	margin-top: 12px;
+}
+
+#work .tiles .visual {
+	min-height: 140px;
+}
+
+#work figure {
+	margin: 0;
+}
+
+#work figure img {
+	display: block;
+	width: 100%;
+	height: auto;
+	background: white;
+	border-radius: 6px;
+}
+
+#work figcaption {
+	font-size: 13px;
+	color: var(--muted);
+	padding: 8px 0;
+}
+
+#work .meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 16px 0;
+}
+
+#work .meta span {
+	background: var(--chip);
+	border-radius: 20px;
+	padding: 4px 10px;
+	font-size: 12px;
+}
+
+#work details {
+	border-top: 1px solid var(--line);
+	padding: 12px 0;
+}
+
+#work summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+#work .pair {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 24px;
+}
+
+#work .pair .visual {
+	min-height: 180px;
+}
+
+@media(max-width:650px) {
+	#work .pair,#work .archive,#work .tiles {
+		grid-template-columns: 1fr;
+	}
+}
+
+.rail .name {
+	font-size: 2rem;
+}
+
+.sec-head h2 {
+	font-size: 1.65rem;
+}
+
+.rail a:focus-visible,summary:focus-visible {
+	outline: 2px solid var(--pine);
+	outline-offset: 3px;
+}
+
+#work .case-notes {
+	margin: 20px 0;
+}
+
+#work .case-notes h3 {
+	font-size: 16px;
+	margin: 18px 0 5px;
+	font-weight: 600;
+}
+
+#work .case-notes p {
+	font-size: 15px;
+	max-width: 70ch;
+	margin: 0 0 10px;
+	color: var(--muted);
+}
+
+#work .visual.awaiting {
+	min-height: 72px;
+	padding: 12px;
+	place-items: start;
+	text-align: left;
+	background: transparent;
+	border-style: solid;
+}
+
+#work .tiles .visual.awaiting,#work .pair .visual.awaiting {
+	min-height: 72px;
+}
+
+#work .archive figure:first-child {
+	grid-column: 1/-1;
+}
+
+#work .archive figure img {
+	max-height: 650px;
+	object-fit: contain;
+}
+
+#work .pair {
+	grid-template-columns: 1fr;
+}
+
+#work .intro h2 {
+	font-size: 24px;
+}
+
+.rail .name {
+	font-size: 1.8rem;
+}
+
+.case-link {
+	display: inline-block;
+	margin: 12px 0 0;
+	font-weight: 600;
+	font-size: 14px;
+}
+
+.project-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 0 0 24px;
+	font-size: 14px;
+}
+
+.case-page main {
+	max-width: 1000px;
+}
+
+.case-page #work .project {
+	border-top: 0;
+	padding-top: 0;
+}
+
+.case-page #work .intro h2 {
+	font-size: 28px;
+}
+
+.case-page .case-notes p {
+	max-width: 75ch;
+}
+
+.case-page .case-notes h3 {
+	font-size: 18px;
+}
+
+.case-page figure {
+	margin: 0;
+}
+
+.case-page .visual img {
+	max-width: 100%;
+	height: auto;
+}
