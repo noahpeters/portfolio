@@ -51,17 +51,34 @@
 							<h2>Cabinitron</h2>
 							<p>A design and manufacturing platform for custom cabinetry and furniture. A living design system brings consistency to a complex application spanning design, fabrication and business operations.</p>
 						</div>
-						<div class="visual awaiting">
-							<div><strong>Room design &amp; 3D workspace</strong><span>Original application screenshot to be added</span></div>
-						</div>
+						<figure>
+							<video class="kitchen-demo" controls muted loop playsinline preload="none"
+								poster="assets/projects/grand-kitchen.webp" width="960" height="540"
+								aria-label="Grand Kitchen in Cabinitron. Light moves across the granite island as the camera glides past. The corner cabinet door folds open and closes.">
+								<source src="assets/projects/grand-kitchen.mp4" type="video/mp4"/>
+								<a href="assets/projects/grand-kitchen.mp4">Watch the Grand Kitchen demo</a>
+							</video>
+							<figcaption>Grand Kitchen in Cabinitron. Watch the light move across the island and the corner door fold clear of the opening.</figcaption>
+						</figure>
 						<div class="tiles">
-							<div class="visual awaiting">
-								<div><strong>Living design system</strong><span>Component library screenshot pending</span></div>
-							</div>
-							<div class="visual awaiting">
-								<div><strong>Advanced cabinet editor</strong><span>Application screenshot pending</span></div>
-							</div>
+							<figure>
+									<a href="assets/projects/components.webp">
+										<img src="assets/projects/components.webp" width="1440" height="1050" loading="lazy" alt="From Trees component catalog showing a base cabinet preview, dimension controls and theme settings"/>
+									</a>
+									<figcaption>Living design system</figcaption>
+								</figure>
+							<figure>
+									<a href="assets/projects/editor.webp">
+										<img src="assets/projects/editor.webp" width="1440" height="1050" loading="lazy" alt="A curved bookcase open in the advanced editor with its construction controls"/>
+									</a>
+									<figcaption>Advanced cabinet editor</figcaption>
+								</figure>
 						</div>
+						<nav class="project-nav" aria-label="Cabinitron links">
+							<a href="https://cabinitron.com/">Visit Cabinitron</a>
+							<a href="https://www.youtube.com/@cabinitron">YouTube</a>
+							<a href="https://www.instagram.com/cabinitron">Instagram</a>
+						</nav>
 						<div class="meta">
 							<span>Product design</span>
 							<span>Design systems</span>
@@ -73,13 +90,26 @@
 							<p>I maintain a shared component library alongside the application. Common controls, dialogs, selection patterns and layout conventions give new workflows an established starting point. Changes to shared components can improve existing screens without redesigning each one independently.</p>
 							<h3>Designing for a manufacturing workflow</h3>
 							<p>The interface connects room layouts, cabinet construction, material selection and fabrication documentation. The challenge is making detailed manufacturing decisions accessible while preserving the precision needed to build the result.</p>
-							<h3>Engineering the product end to end</h3>
-							<p>The same product connects design to estimating, approvals and production. Its underlying architecture supports parametric objects, material and hardware catalogs, and manufacturing geometry.</p>
+							<h3>Rendering a room in the browser</h3>
+							<p>When I change a cabinet’s width, the editor updates the room model and rebuilds the affected geometry. Three.js draws the interactive view with WebGL. For a still image, the browser loads a GPU path tracer on demand.</p>
 						</div>
-						<details>
-							<summary>Engineering behind the interface</summary>
-							<p>Parametric design, material and hardware catalogs, manufacturing documentation, geometry and rendering, estimating and customer workflows. Shared UI components support consistent interaction patterns across the application.</p>
-						</details>
+						<figure>
+							<a href="assets/projects/technology-stack.svg">
+								<img src="assets/projects/technology-stack.svg" width="1320" height="876" loading="lazy" alt="React controls update room state. Assembly geometry feeds the live viewport and photo renderer. The Worker stores revisions in D1 and files in R2."/>
+							</a>
+							<figcaption><a href="assets/projects/technology-stack.svg">Open the full-size technology stack diagram</a></figcaption>
+						</figure>
+						<div class="case-notes">
+							<h3>How the services connect</h3>
+							<p>The designer, business portal and customer portal share a Cloudflare Worker. ChatGPT connects through MCP, so a designer can ask for a printable cut list using a saved revision and the shop’s stock sizes.</p>
+							<p>I maintain <a href="https://github.com/from-trees/ctron-parametric-object">CTRON, an open parametric object specification</a>. It gives independent tools a common format for exchanging editable construction objects.</p>
+						</div>
+						<figure>
+							<a href="assets/projects/service-architecture.svg">
+								<img src="assets/projects/service-architecture.svg" width="1610" height="1109" loading="lazy" alt="Cabinitron connects browser and MCP clients to shared storage, identity providers, payments and email. A separate review Worker handles previews, CI and releases."/>
+							</a>
+							<figcaption><a href="assets/projects/service-architecture.svg">Open the full-size service architecture diagram</a></figcaption>
+						</figure>
 					</article>
 				</section>
 				<!-- Page content ends here. -->
