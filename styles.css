@@ -4,7 +4,9 @@
     --paper:#f3f4f1; --panel:#ffffff; --ink:#18211c; --muted:#5c665f;
     --line:#d8dcd4; --pine:#1e4636; --pine-ink:#ffffff; --walnut:#9a5a28;
     --chip:#e9ede6; --accent-soft:#e3ece4;
-    --serif:"Newsreader",Georgia,serif; --sans:"Archivo",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+    --serif: Georgia, serif;
+    --sans: system-ui, sans-serif;
+    --mono: ui-monospace, monospace;
   }
   @media (prefers-color-scheme: dark){
     :root{ --paper:#121714; --panel:#1a211c; --ink:#e8ece7; --muted:#a3ada4;
