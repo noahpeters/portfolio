@@ -1,6 +1,9 @@
 /*
 !/*.html
 !/*.css
+!/favicon.ico
+!/favicon.svg
+!/apple-touch-icon.png
 !/styles
 !/assets
 /_template.html
