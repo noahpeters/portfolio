@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8"/>
+		<script defer src="/assets/analytics.js"></script>
+		<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+		<meta content="light dark" name="color-scheme"/>
+		<link href="/favicon.ico" rel="icon" sizes="16x16 32x32 48x48"/>
+		<link href="/favicon.svg" rel="icon" type="image/svg+xml" sizes="any"/>
+		<link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+		<title>Imperium Astralis | Noah Peters</title>
+		<meta content="I’m building a turn-based galactic simulation that connects scientific discovery, engineering and the choices civilizations make as they settle new worlds." name="description"/>
+		<link rel="canonical" href="https://noah.peters.haus/imperium-astralis"/>
+		<meta property="og:type" content="website"/>
+		<meta property="og:site_name" content="Noah Peters"/>
+		<meta property="og:url" content="https://noah.peters.haus/imperium-astralis"/>
+		<meta property="og:title" content="Imperium Astralis | Noah Peters"/>
+		<meta property="og:description" content="I’m building a turn-based galactic simulation that connects scientific discovery, engineering and the choices civilizations make as they settle new worlds."/>
+		<meta property="og:image" content="https://noah.peters.haus/assets/social/imperium-astralis.jpg"/>
+		<meta property="og:image:type" content="image/jpeg"/>
+		<meta property="og:image:width" content="1200"/>
+		<meta property="og:image:height" content="630"/>
+		<meta property="og:image:alt" content="Galactic map centered on Solra, with fleet markers and a report on the ocean world Arca."/>
+		<meta name="twitter:card" content="summary_large_image"/>
+		<meta name="twitter:title" content="Imperium Astralis | Noah Peters"/>
+		<meta name="twitter:description" content="I’m building a turn-based galactic simulation that connects scientific discovery, engineering and the choices civilizations make as they settle new worlds."/>
+		<meta name="twitter:image" content="https://noah.peters.haus/assets/social/imperium-astralis.jpg"/>
+		<meta name="twitter:image:alt" content="Galactic map centered on Solra, with fleet markers and a report on the ocean world Arca."/>
+		<link href="styles.css" rel="stylesheet"/>
+	</head>
+	<body class="case-page">
+		<div class="layout">
+			<!-- Shared sidebar: copy this block from _template.html when adding a page. -->
+			<header class="rail">
+				<h1 class="name">Noah Peters</h1>
+				<p class="role">Software Engineer / Design Engineering</p>
+				<p class="lede">I build software products across product design, user experience and engineering. My work spans consumer publishing, professional applications, commerce and developer tooling.</p>
+				<nav aria-label="Sections" class="toc">
+					<a href="index.html#work">Selected work</a>
+					<a href="index.html#owned">Other products</a>
+					<a href="index.html#scale">Engineering at scale</a>
+					<a href="index.html#earlier">Career history</a>
+					<a href="index.html#toolkit">Toolkit</a>
+					<a href="index.html#approach">Approach</a>
+				</nav>
+				<div class="contact">
+					<a class="btn primary" href="mailto:noah@peters.haus">Email me</a>
+					<div class="row">
+						<a class="btn" href="https://github.com/noahpeters" rel="noopener" target="_blank">GitHub</a>
+						<a class="btn" href="https://www.linkedin.com/in/noahpeters/" rel="noopener" target="_blank">LinkedIn</a>
+					</div>
+				</div>
+			</header>
+			<main>
+				<!-- Project navigation: keep the overview link and add links to other projects as needed. -->
+				<nav aria-label="Project navigation" class="project-nav">
+					<a href="index.html#work">All selected work</a>
+					<a href="cabinitron.html">Cabinitron</a>
+					<a href="bulletin.html">Bulletin</a>
+					<a href="from-trees.html">From Trees</a>
+					<a href="configurator.html">Table configurator</a>
+					<a href="design-system.html">Cabinitron design system</a>
+				</nav>
+
+				<!-- Page content starts here. -->
+				<section id="work">
+					<article class="project" id="imperium-astralis">
+						<div class="eyebrow">03 / Simulation / In development</div>
+						<div class="intro">
+							<h2>Imperium Astralis</h2>
+							<p>Galactic strategy, scientific discovery, and civilization simulation.</p>
+						</div>
+						<figure>
+							<a href="assets/projects/imperium-astralis.webp">
+								<img src="assets/projects/imperium-astralis.webp" alt="Galactic map centered on Solra, with fleet markers and a report on the ocean world Arca." width="2160" height="1134"/>
+							</a>
+							<figcaption>The opening turn in Galactic Armageddon. Fleet positions and colony conditions share a single view.</figcaption>
+						</figure>
+						<div class="meta">
+							<span>Simulation design</span>
+							<span>TypeScript</span>
+							<span>React</span>
+							<span>Web Workers</span>
+						</div>
+						<div class="case-notes">
+							<h3>One galaxy, three starting conditions</h3>
+							<p>I’m building Imperium Astralis as a turn-based strategy simulation inspired by <em>Master of Orion II</em>. The engineering challenge is to make one set of rules produce very different strategic choices. I start by varying the age of the galaxy. In First Contact, you have one homeworld and no known neighbors. You send survey ships to find planets and colony ships to settle them.</p>
+							<p>Galactic Frontier opens with several colonies and a race for territory. In Galactic Armageddon, rival civilizations already know each other and much of the galaxy is settled. The same rules now put a premium on diplomacy and military readiness.</p>
+							<h3>What a tax increase can cost</h3>
+							<p>Raising taxes can help pay for a fleet. Push past what residents will tolerate and both morale and loyalty fall. Lower morale cuts industrial output, slowing construction of the very ships the tax was meant to support. Low loyalty makes a colony more vulnerable to unrest.</p>
+							<p>The colony report breaks down the pressures on residents, from taxes to voting rights. That lets players trace a slowdown to a particular policy before changing it.</p>
+							<p>Beyond your borders, espionage can reveal a rival’s colony. You can send ships or open negotiations. Even a diplomatic agreement depends on domestic politics. To form a council, each government must ratify the same charter under its own laws.</p>
+						</div>
+						<figure>
+							<a href="assets/projects/imperium-astralis-diplomacy.webp">
+								<img src="assets/projects/imperium-astralis-diplomacy.webp" alt="Diplomacy panel comparing known colonies, treaties, trust and respect across four neighboring civilizations." width="1320" height="954" loading="lazy"/>
+							</a>
+							<figcaption>All four neighbors are at peace with the Aurelian Union. The Union tracks trust and respect separately for each neighbor.</figcaption>
+						</figure>
+						<div class="case-notes">
+							<h3>How a discovery becomes a working farm</h3>
+							<p>The Discovery Atlas traces scientific ideas back to their sources and prerequisites. It distinguishes established findings from extrapolation, speculation and fiction. Take the problem of feeding a colony on barren ground. Because roots can absorb nutrients dissolved in water, crops can grow without fertile soil. They still need light, oxygen and a steady supply of clean water.</p>
+							<p>The Engineering Atlas asks what it takes to put that knowledge to work. In the campaign, developing controlled-environment agriculture gives a civilization the plans for an Agricultural Complex. A colony still has to divert industry from other projects to build it before the harvest contributes to its food supply.</p>
+						</div>
+						<figure>
+							<a href="assets/projects/vertical-root-gallery.webp">
+								<img src="assets/projects/vertical-root-gallery.webp" alt="A grower inspects stacked beds of leafy crops above a cutaway showing roots suspended in circulating water." width="1600" height="900" loading="lazy"/>
+							</a>
+							<figcaption>Vertical Root Gallery, an Engineering Atlas concept for growing crops in stacked hydroponic beds.</figcaption>
+						</figure>
+						<div class="case-notes">
+							<h3>Making turns reproducible</h3>
+							<p>I run the simulation in a Web Worker so the React interface can stay responsive while a turn resolves. With the same starting conditions and random seed, I can replay a sequence of orders and trace an unexpected outcome back to the decisions that produced it.</p>
+							<p>Structured data contracts keep discoveries, engineering projects and the specifications they produce distinct. Validation catches broken references and missing prerequisites before the simulation uses the data.</p>
+							<h3>Balancing a work in progress</h3>
+							<p>In a separate balancing workbench, I can compare research paths against the same colony economy and see how much production each leaves for local construction. The workbench covers the full Atlas. Some designs still exist only as proposals, and some campaign projects have only part of their intended effects.</p>
+						</div>
+					</article>
+				</section>
+				<!-- Page content ends here. -->
+			</main>
+		</div>
+	</body>
+</html>

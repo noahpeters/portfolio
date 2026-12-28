@@ -11,7 +11,7 @@ Cloudflare Workers Builds connects directly to GitHub. Once connected, each push
 ### Repository settings
 
 - [wrangler.jsonc](wrangler.jsonc) sets the Worker name, compatibility date, and repository root as the static asset directory.
-- [.assetsignore](.assetsignore) includes root HTML and CSS files plus `styles/` and `assets/`. It excludes `_template.html`, the README, and tooling files. Update it when adding a new asset directory.
+- [.assetsignore](.assetsignore) includes root HTML and CSS files, `sitemap.xml`, `styles/` and `assets/`. It excludes `_template.html`, the README, and tooling files. Update it when adding a new asset directory.
 
 ### One-time Cloudflare setup
 
